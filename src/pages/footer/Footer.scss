@@ -1,0 +1,244 @@
+*{
+    font-family: 'satoshi';
+}
+
+footer{
+    padding-top: 70px;
+
+    .container{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding-bottom: 40px;
+        flex-wrap: wrap;
+        gap: 40px;
+
+        .content1{
+            display: flex;
+            flex-direction: column;
+            gap: 26px;
+            align-items: start;
+
+            p{
+                font-size: clamp(20px, 4vw, 24px);
+            }
+            .text{
+                font-size: clamp(14px, 2vw, 16px);
+                font-weight: normal;
+            }
+
+            .inputs{
+                display: flex;
+                align-items: center;
+                justify-content: center;
+
+                input{
+                    background: #1D1D1D;
+                    width: 247px;
+                    padding: 9px 11px;
+                    border-radius: 10px 0 0 10px;
+                    font-size: 16px;
+                    font-weight: normal;
+
+                    &::placeholder{
+                        color: #403F3F;
+                    }
+                    
+                }
+                button{
+                    padding: 9px 18px;
+                    border-radius: 0px 10px 10px 0px;
+                    font-size: 16px;
+                    font-weight: normal;
+                    cursor: pointer;
+                    background: #AB572D;
+                    transition: .3s ease;
+
+                    &:hover{
+                        background:#ab7f2d ;
+                    }
+
+                }
+            }
+
+            .icons{
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 12px;
+
+                .icon{
+                    cursor: pointer;
+                    font-size: 28px;
+                }
+            }
+        }
+
+        .content2{
+            display: flex;
+            gap: 108px;
+            justify-content: center;
+            align-items: start;
+
+            ul{
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+                align-items: start;
+                justify-content: center;
+
+                .menu-title{
+                    font-weight: bold;
+                    font-size: 16px;
+                }
+
+                li> a{
+                    font-size: 16px;
+                    position: relative;
+                    padding-bottom: 5px;
+
+                }
+                li > a::after{
+                    content: '';
+                    width: 0%;
+                    height: 1px;
+                    background: white;
+                    position: absolute;
+                    bottom: 0;
+                    left: 50%;
+                    transform: translateX(-50%);
+                    transition: .3s ease;
+
+                }
+
+                li > a:hover::after{
+                    width: 100%;
+                }
+            }
+        }
+
+    }
+
+    .end{
+        justify-content: center;
+        padding-block: 40px 25px;
+        border-top: 1px solid #333333;
+
+        span{
+            font-size: 11px;
+        }
+    }
+}
+
+@media(max-width: 1231px){
+    footer > .container{
+        justify-content: center;
+
+       .content1{
+        width: 100%;
+        justify-self: flex-start;
+       }
+
+       
+    }
+}
+
+
+@media(max-width: 831px){
+    footer > .container{
+       .content2{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, auto);
+        gap: 108px 200px;
+       }
+
+       
+    }
+}
+
+@media(max-width: 650px){
+    footer > .container{
+       .content2{
+     
+        gap: 108px 180px;
+       }
+
+       
+    }
+}
+
+
+@media(max-width: 600px){
+    footer > .container{
+       .content2{
+     
+        gap: 108px 160px;
+       }
+
+       
+    }
+}
+
+
+
+
+@media(max-width: 550px){
+    footer > .container{
+       .content2{
+     
+        gap: 108px 140px;
+       }
+
+       
+    }
+}
+
+
+@media(max-width: 500px){
+    footer > .container{
+       .content2{
+     
+        gap: 98px 120px;
+       }
+
+       
+    }
+}
+
+
+@media(max-width: 450px){
+    footer > .container{
+
+       .content2{
+        gap: 88px 100px;
+       }
+
+       
+    }
+}
+
+
+@media(max-width: 415px){
+    footer > .container{
+
+       .content2{
+        gap: 78px 80px;
+       }
+
+       
+    }
+}
+
+
+
+@media(max-width: 380px){
+    footer > .container{
+
+       .content2{
+        gap: 78px 65px;
+       }
+
+       
+    }
+}

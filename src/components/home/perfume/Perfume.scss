@@ -1,0 +1,66 @@
+* {
+    font-family: 'satoshi';
+}
+
+
+.perfume {
+    min-height: 538px;
+    background-image: url('../../../images/homePage/perfumeFone.png');
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    .container {
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        justify-content: center;
+        gap: 17px;
+
+
+        h2 {
+            font-size: clamp(35px, 6vw, 50px);
+            font-weight: normal;
+        }
+        p{
+            font-size: clamp(16px, 3vw, 20px);
+            font-weight: lighter;
+        }
+
+        button{
+            padding: 14px 30px;
+            font-size: 16px;
+            background-color: #AB572D;
+            border-radius: 10px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: .3s ease;
+            margin-top: 51px;
+
+            &:hover{
+                background-color: #ab7f2d;
+            }
+        }
+
+    }
+
+}
+
+
+
+@media(max-width: 1050px){
+    .perfume {
+        background-position: center;
+    }
+}
+
+@media(max-width:450px){
+    .perfume > .container{
+        h2 > br{
+            display: none;
+        }
+        p > br{
+            display: none;
+        }
+    }
+}

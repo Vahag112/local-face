@@ -1,0 +1,60 @@
+.collections {
+    padding: 50px 0px;
+
+    .container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 55px;
+
+        h2 {
+            font-family: 'satoshi';
+            font-size: clamp(35px, 6vw, 50px);
+            font-weight: normal;
+            color: #AB572D;
+        }
+
+        .content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 46px;
+            
+
+            .box {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 46px;
+                flex-wrap: wrap;
+
+
+                .item {
+                    position: relative;
+
+                    img{
+                        flex: 1;
+                        width: 100%;
+                    }
+
+                    span {
+                        position: absolute;
+                        left: 25px;
+                        bottom: 25px;
+                        font-size: clamp(18px, 4vw,24px);
+                        font-family: 'satoshi';
+                        font-weight: normal;
+                    }
+                }
+
+
+            }
+        }
+
+
+    }
+
+
+}

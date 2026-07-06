@@ -1,0 +1,83 @@
+.product{
+    padding: 70px 0px;
+
+    .container{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        gap: 55px;
+
+        h2{
+            font-size: clamp(35px, 6vw, 50px);
+            font-family: 'satoshi';
+            color: #AB572D;
+            font-weight: normal;
+        }
+
+        .content{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            max-width: 1210px;
+            width: 100%;
+
+            svg{
+                font-size: 40px;
+                cursor: pointer;
+                fill: gray;
+
+            }
+
+
+            .box{
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                gap: 37px;
+                overflow-x:auto;
+                width: 100%;
+                .item{
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    justify-content: center;
+                    padding-bottom: 25px;             
+                    border-radius: 8px;      
+                    background: linear-gradient(to right , #0E0E0E , #191919);
+                    img{
+                        height: 352px;
+                    }
+
+                    h3{
+                        font-size: clamp(17px, 3vw, 20px);
+                        font-family: 'satoshi';
+                        font-weight: normal;
+                    }
+                    .detal{
+                        margin-top:8px ;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        gap: 10px;
+
+                        span:nth-of-type(1){
+                            color: #AB572D;
+                            font-family: 'satoshi';
+                            font-weight: 600;
+                        }
+                        span:nth-of-type(2){
+                            font-family: 'satoshi';
+                            font-weight: 100;
+                        }
+                    }
+                }
+
+            }
+        }
+    }
+}
+
+
+

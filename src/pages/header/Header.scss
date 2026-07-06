@@ -1,0 +1,166 @@
+header{
+    padding-block: 40px 25px;
+ 
+    .container{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+
+        nav > ul{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 70px;
+
+            li > a{
+                font-size: 16px;
+                font-family: 'satoshi';
+                padding-bottom: 5px;
+                position: relative;
+            }
+            li > a::after{
+                content: '';
+                position: absolute;
+                bottom: 0;
+                left: 50%;
+                transform: translateX(-50%);
+                height: 1px;
+                background: white;
+                width: 0%;
+                transition: .3s ease;
+
+            }
+            li > a:hover::after{
+                width: 100%;
+            }
+            
+
+        }
+
+        .icons{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 24px;
+            span{
+                font-size: 32px;
+            }
+
+            
+        }
+        
+        .bars , .bars2{
+            cursor: pointer;
+            font-size: 30px;
+            display: none;
+            margin-bottom: 5px;
+        }
+
+    }
+}
+
+
+@media(max-width:1155px ){
+    header > .container{
+        nav > ul{
+            gap: 55px;
+        }
+    }
+}
+
+@media(max-width:1055px ){
+    header > .container{
+
+        .bars{
+            display: flex;
+        }
+
+        nav {
+            position: fixed;
+            top: 100px;
+            right: 0;
+            width: 200px;
+            padding: 40px 25px; 
+            background: linear-gradient(
+                rgb(78, 78, 78) , gray,rgb(78, 78, 78)
+            );
+            border-radius: 10px 0 0 10px;
+            transform: translateX(120%);
+            transition: .3s ease;
+
+
+            ul{
+                flex-direction: column;
+                gap: 20px;
+                align-items: center;
+                width: 100%;
+                li{
+                    width: 100%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                }
+
+                li > a{ 
+                    padding-bottom: 20px;
+                    border-bottom: 1px solid white;
+                    width: 100%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                }
+
+                li> a:hover::after{
+                    display: none;
+                }
+            }
+        }
+
+        .active{
+            transform: translateX(0%) !important;
+            z-index: 998;
+
+        }
+    }
+}
+
+@media(max-width: 630px){
+    header> .container> .icons{
+        gap: 18px;
+    }
+}
+
+@media(max-width: 550px){
+    header > .container {
+        nav{
+            border-radius: 10px 10px 0px 0px;
+            padding-bottom:30px ;
+        }
+
+        .icons{
+            position: fixed;
+            right: 0;
+            width: 200px;
+            padding-bottom: 10px;
+            border-radius: 0px 0px 10px 10px;
+            top: 462px;
+            background: rgb(78, 78, 78);
+            gap: 10px;
+            transition: .3s ease;
+            transform: translateX(120%);
+
+
+
+            .bars{
+                display: none;
+            }
+
+        }
+        
+        .bars2{
+            display: flex;
+        }
+       
+    }
+}

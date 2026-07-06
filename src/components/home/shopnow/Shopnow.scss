@@ -1,0 +1,113 @@
+.shopNow{
+    padding-bottom: 39px;
+    .container{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        img{
+            max-width: 430px;
+            width: 100%;
+        }
+
+        .item{
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            align-items: start;
+            
+            h2{
+                font-size: clamp(35px , 5vw, 60px);
+                font-family: 'satoshi';
+                font-weight: lighter;
+            }
+            p{
+                font-size: clamp(18px, 3vw, 24px);
+                font-family: 'satoshi';
+                font-weight: lighter;
+            }
+
+            button{
+                padding: 14px 30px;
+                border-radius: 10px;
+                background: #AB572D;
+                color: white;
+                font-family: 'satoshi';
+                font-size: 16px;
+                cursor: pointer;
+                margin-top: 64px;
+                transition: .3s ease;
+
+                &:hover{
+                    background: #ae772e;
+                }
+            }
+        }
+    }
+}
+
+@media(max-width: 1274px){
+    .shopNow > .container{
+
+        img{
+            max-width: 400px;
+        }
+      
+    }
+
+    
+}
+
+@media(max-width: 1020px){
+    .shopNow > .container{
+        /* padding-top: 70px; */
+        justify-content: center;
+        flex-wrap: wrap-reverse;
+        gap: 40px;
+      
+    }
+
+    
+}
+
+
+@media(max-width: 495px){
+    .shopNow > .container{
+        .item{
+
+            h2{
+                br{
+                    display: none;
+                }
+            }
+            p{
+                br{
+                    display: none;
+                }
+            }
+
+            button{
+                margin-top: 50px;
+            }
+        }
+      
+    }
+
+    
+}
+
+
+@media(max-width: 465px){
+    .shopNow > .container{
+        .item{
+
+            button{
+                margin-top: 40px;
+            }
+        }
+      
+    }
+
+    
+}
+
